@@ -1,121 +1,232 @@
-# NOEMA — THE UNBOUND ATLAS
+<p align="center"><img src="favicon.svg" width="90" alt="NOEMA emblem"></p>
 
-**Creative LAB · 38개의 세계, 하나의 감각.**
+<h1 align="center">NOEMA — THE UNBOUND ATLAS</h1>
 
-Creative LAB 저장소의 루트에 배치할 **정적 포털**입니다. 2026-11-14 기준 `teamprotofelix/Creative_LAB`의 `main` 브랜치에 존재하는 38개 폴더와 각 폴더의 `index.html`을 확인하고 연결했습니다.
+<p align="center"><strong>Creative LAB · 38 Worlds, One Sense of Wonder</strong></p>
+<p align="center">Art · Cognition · Life · Memory · Imagination · The Cosmos</p>
+<p align="center"><a href="https://creative-lab.moip.ai.kr/">Enter NOEMA</a> · <a href="#the-atlas-of-38-worlds">Explore the Worlds</a> · <a href="#join-the-experiment">Join the Experiment</a></p>
 
-## 저장소 루트에 설치하기
+<p align="center">
+  <img src="assets/worlds/mindscape.webp" width="32%" alt="MINDSCAPE conceptual artwork">
+  <img src="assets/worlds/aether.webp" width="32%" alt="AETHER conceptual artwork">
+  <img src="assets/worlds/outside.webp" width="32%" alt="THE OUTSIDE conceptual artwork">
+</p>
 
-1. `NOEMA_Creative_LAB_Portal_v2_38worlds.zip`을 압축 해제합니다.
-2. 압축 해제한 **내용물**인 `index.html`, `favicon.svg`, `assets/`, `README.md`, `.nojekyll`을 기존 `Creative_LAB` 저장소의 **루트**에 업로드합니다. ZIP 파일 자체를 올리거나 `NOEMA_PORTAL` 등의 상위 폴더를 만들지 마세요.
-3. 기존 38개 작품 폴더는 수정·삭제하지 마세요. 포털 링크는 같은 저장소 안의 `./폴더명/index.html`을 가리킵니다.
-4. 이미 존재하는 `CNAME` 파일은 **그대로 유지**하세요. GitHub 저장소에서 확인한 값은 `creative-lab.moip.ai.kr`입니다. 이 ZIP에는 `CNAME`을 넣지 않았습니다.
-5. GitHub Pages가 `main` / `/(root)`에서 배포되도록 설정되어 있는지 확인합니다. 새 커밋이 배포되면 https://creative-lab.moip.ai.kr/ 에서 포털을 볼 수 있습니다. DNS 전파·Pages 배포는 GitHub의 실제 설정에 따릅니다.
+> This is not a place where answers are exhibited. It is a place where experiences not yet named begin.
 
-로컬에서는 `index.html`을 더블 클릭해 화면과 컨트롤을 확인할 수 있습니다. **단독 ZIP에는 작품 폴더가 들어 있지 않으므로 작품 링크는 연결한 저장소에서만 정상적으로 열립니다.** 완전한 로컬 점검을 원한다면 기존 38개 폴더가 있는 저장소 루트에 이 파일을 복사하세요.
+## About Creative LAB
 
-## 작품 연결 목록
+**Creative LAB** is an experimental digital art laboratory exploring the expressive possibilities of artificial intelligence, creative coding and interactive web experiences.
 
-| 폴더 경로 | 작품 | 이 포털이 안내하는 경험 |
-|---|---|---|
-| [`aether/index.html`](./aether/index.html) | **AETHER** · 생명의 언어 | 빛 입자들이 숨 쉬고 꽃피는 3차원 생명. 손짓으로 호흡·개화·궤도를 바꿉니다. |
-| [`anima/index.html`](./anima/index.html) | **ANIMA** · 살아있는 페이지 | 신경망을 가진 가상 개체들이 서로 반응하며 실시간으로 진화하는 생태계입니다. |
-| [`anomalia/index.html`](./anomalia/index.html) | **ANOMALIA** · 상상력 바깥의 지도 | 사건의 안쪽에서 네 번째 방향까지. 다섯 세계를 건너 숨겨진 여섯 번째 세계를 해금합니다. |
-| [`auroramind/index.html`](./auroramind/index.html) | **AURORAMIND** · 당신이라는 우주 | 움직임으로 만들어진 별들이 남아 있는 개인 우주. 다시 돌아와도 별자리를 기억합니다. |
-| [`beyond/index.html`](./beyond/index.html) | **BEYOND** · 가능성의 틈 | 반전·삭제·증폭·결합·미래의 다섯 렌즈로 정답의 바깥에서 새로운 질문을 만듭니다. |
-| [`engram/index.html`](./engram/index.html) | **ENGRAM** · 관찰자의 귀환 | 20초 동안의 움직임이 별자리가 됩니다. 남긴 단어와 함께 기억 보관소에 담아봅니다. |
-| [`mindscape/index.html`](./mindscape/index.html) | **MINDSCAPE** · 상상력의 경계 너머 | 1,600개의 입자가 글자와 구체 사이를 오가며 움직임과 충격파에 반응합니다. |
-| [`names/index.html`](./names/index.html) | **NAMES** · 이름의 우주 | 이름 하나를 씨앗으로 별자리를 탄생시키고, 그 우주의 시간을 직접 움직입니다. |
-| [`nocturne/index.html`](./nocturne/index.html) | **NOCTURNE** · 별의 정원 | 어둠 속에 별꽃을 심고, 꽃마다 깃든 시를 읽는 당신만의 작은 정원입니다. |
-| [`outside/index.html`](./outside/index.html) | **THE OUTSIDE** · 인지의 바깥 | 원환·접힘·기억·프랙털·지평선의 세계를 건너 여섯 번째 관측자 차원을 엽니다. |
-| [`someone/index.html`](./someone/index.html) | **SOMEONE** · 당신을 보고 있는 웹사이트 | 움직임에 깨어나는 미지의 존재. 약 60초 뒤에 누가 누구를 보고 있었는지 드러납니다. |
-| [`sum/index.html`](./sum/index.html) | **SUM** · 숨 | 빛의 흐름에 손을 얹고, 한 번 숨을 고르며 공간의 색을 바꾸는 고요한 방입니다. |
-| [`the-site-that-knows-you-improved/index.html`](./the-site-that-knows-you-improved/index.html) | **THE SITE THAT KNOWS YOU** · 당신을 닮은 별자리 | 움직임과 멈춤을 시각적인 별자리 초상화로 완성합니다. 성격 검사가 아닌 예술 경험입니다. |
-| [`threshold/index.html`](./threshold/index.html) | **THE THRESHOLD** · 뚫는 자의 기록 | 스크롤로 벽에 균열을 내고 빛을 쏟아내며 여섯 장면의 경계를 통과합니다. |
-| [`unfelt/index.html`](./unfelt/index.html) | **UNFELT** · 감정의 바깥 | 거리·무게·흔적·시간을 선택해 아직 존재하지 않던 감정의 이름을 탄생시킵니다. |
-| [`unwritten/index.html`](./unwritten/index.html) | **UNWRITTEN** · 아직 쓰이지 않은 세계 | 사건의 지평선부터 형광 정원, 기억의 바다, 가능성의 도시, 프랙털, 오로라까지. |
+Its central exhibition, **NOEMA — THE UNBOUND ATLAS**, brings together 38 independent browser-based worlds. Each begins with a different question about perception, existence, time, memory, life, imagination or the universe. Visitors do not merely observe the artwork: their gestures, choices, words, movement and stillness can become part of the experience.
 
-## 포털에서 할 수 있는 일
+The project explores how computational systems can become creative media, and how human–AI collaboration might open new forms of expression beyond conventional websites, images and text. It is an artistic and philosophical exploration, not a claim that AI systems possess consciousness, feelings or subjective experience.
 
-- **실시간 입자 우주**: 첨부된 MINDSCAPE 스타일의 3D 입자 구체를 바탕으로 새로 만든 38개 궤도형 네비게이터입니다. 빛나는 점을 클릭하면 오른쪽(모바일은 아래쪽)의 작품 상세 정보가 갱신됩니다.
-- **입자 단어 형상화**: 원하는 단어를 입력해 입자 구체를 글자로 잠시 변화시킵니다. `파동`과 `정지 / 재생` 버튼이 동작합니다.
-- **작품 입장**: 선택한 작품의 `이 세계로 입장하기`, 또는 아틀라스의 개별 카드를 클릭하면 해당 작품의 `index.html`로 직접 이동합니다.
-- **무작위 세계 입장**: 두 개의 무작위 버튼이 현재 선택된 작품을 제외한 37개 중 하나로 바로 이동합니다.
-- **5개 분야**: 인지·감각, 생명·진화, 기억·흔적, 발상·창조, 우주·차원. 분야 필터와 검색을 함께 사용할 수 있습니다.
-- **선택형 사운드**: 기본적으로 꺼져 있으며, 사용자 클릭 후에만 브라우저 안에서 합성한 소리를 냅니다.
-- **키보드**: 작품 영역에서 `←`, `→`는 이전·다음 세계, `B`는 파동, `/`는 검색창 포커스입니다. 키보드 사용자는 첫 번째 스킵 링크로 세계 목록에 바로 이동할 수 있습니다.
-- **접근성과 저사양 대응**: 모바일 입자 수 축소, 고 DPI 픽셀 제한, 숨겨진 탭에서 프레임 일시 중지, `prefers-reduced-motion` 반영, Canvas 불가 시 일반 카드 링크 유지.
+**Visit:** [creative-lab.moip.ai.kr](https://creative-lab.moip.ai.kr/)
 
-## 구조
+The current portal is primarily in Korean, with English work titles and visual navigation. This English README introduces the collection to international audiences; it does not imply that every artwork has a complete English interface.
 
+## Our creative philosophy
+
+- **Beyond utility:** Digital spaces can offer contemplation, beauty, surprise and questions, not only practical tools.
+- **The visitor as participant:** Interaction can transform the artwork rather than simply navigate it.
+- **Emergent expression:** Simple computational rules can generate intricate visual patterns and changing virtual environments.
+- **Memory and continuity:** A moment, a gesture or a word can become a trace within an artwork.
+- **Human–AI creativity:** Explore new artistic possibilities through collaboration while distinguishing creative metaphor from scientific evidence.
+- **Open-ended exploration:** There is no single correct interpretation or required path through the atlas.
+
+## Explore five creative domains
+
+The current portal catalog groups its worlds into five themes:
+
+| Domain | Worlds | Focus |
+| --- | ---: | --- |
+| Perception & Sensation | 16 | Observation, attention, self-reflection, emotion and the senses |
+| Life & Evolution | 6 | Artificial life, organic patterns, growth and transformation |
+| Memory & Traces | 6 | Time, persistence, gestures and traces of previous encounters |
+| Ideas & Creation | 4 | Imagination, language, new questions and creative possibilities |
+| Cosmos & Dimensions | 6 | Space, boundaries, infinity and unfamiliar geometries |
+| **Total** | **38** | **Independent interactive works** |
+
+## The atlas of 38 worlds
+
+The links below open each work directly on the configured website. The English summaries describe the artistic concepts recorded in the portal catalog and original documentation.
+
+### Perception & Sensation
+
+| World | Experience |
+| --- | --- |
+| [MINDSCAPE](https://creative-lab.moip.ai.kr/mindscape/) | 1,600 particles transform between words and a sphere, responding to movement and shockwaves. |
+| [SOMEONE](https://creative-lab.moip.ai.kr/someone/) | An unfamiliar presence awakens through interaction and asks who is observing whom. |
+| [SUM](https://creative-lab.moip.ai.kr/sum/) | A quiet room of flowing light and changing colors, inspired by breathing and stillness. |
+| [THE SITE THAT KNOWS YOU](https://creative-lab.moip.ai.kr/the-site-that-knows-you-improved/) | Movement and pauses become a constellation portrait; an artwork, not a personality assessment. |
+| [UNFELT](https://creative-lab.moip.ai.kr/unfelt/) | Compose the name of an unfamiliar emotion through choices about distance, weight, traces and time. |
+| [AION — THE BETWEEN](https://creative-lab.moip.ai.kr/AION_THE_BETWEEN/) | Explore seven rooms of observation, time, life, mind, cognition, connection and infinity, with a hidden observer's room. |
+| [MIRROR OF COGNITION](https://creative-lab.moip.ai.kr/BB_mirror/) | Eight scenes of movement, traces, breath, time, questions, memory, disappearance and return. |
+| [THE SPACE BETWEEN](https://creative-lab.moip.ai.kr/BC_THE_SPACE_BETWEEN/) | Seven reflective spaces that turn experiences of time, breath and relationships into a quiet letter. |
+| [LIMEN — THE EDGE](https://creative-lab.moip.ai.kr/LIMEN/) | Gardens of breath, time, mind, life, perception and connection lead to a personal sentence. |
+| [MIRROR — REACTION](https://creative-lab.moip.ai.kr/Mirror_BC/) | Gray–Scott reaction-diffusion patterns respond to touch in seven reflective scenes. |
+| [OBSERVER](https://creative-lab.moip.ai.kr/OBSERVER/) | Plant stars and create a universe with a signature of the current visit. |
+| [PHENOMENON — SIX](https://creative-lab.moip.ai.kr/PHENOMENON_00/) | Six chapters of breath, time, life and words rendered as starlight. |
+| [PHENOMENON — EIGHT](https://creative-lab.moip.ai.kr/PHENOMENON_8CH/) | Eight chapters exploring the observer and the observed, from darkness to a final encounter. |
+| [SAI — THE INTERVAL](https://creative-lab.moip.ai.kr/SAI_The_Interval_00/) | Explore intervals between breaths, thoughts, time, others and the self; compose a poem and constellation. |
+| [MIRROR — SEVEN QUESTIONS](https://creative-lab.moip.ai.kr/mirror/) | Reflect on attention, identity and silence through seven questions and a session portrait. |
+| [MIRROR ROOM](https://creative-lab.moip.ai.kr/mirror_room/) | Leave reaction-diffusion traces and encounter a mirror of movement after a quiet interval. |
+
+### Life & Evolution
+
+| World | Experience |
+| --- | --- |
+| [AETHER](https://creative-lab.moip.ai.kr/aether/) | A three-dimensional life-inspired particle sculpture that breathes, blooms and changes orbit. |
+| [ANIMA](https://creative-lab.moip.ai.kr/anima/) | An artificial ecosystem of virtual creatures with neural networks and evolving interactions. |
+| [NOCTURNE](https://creative-lab.moip.ai.kr/nocturne/) | Plant starflowers in a dark garden and discover poetry within them. |
+| [BETWEEN — THE GARDEN](https://creative-lab.moip.ai.kr/BETWEEN_00/) | Plant seeds of light and return to see growth calculated from elapsed time. |
+| [LUMEN](https://creative-lab.moip.ai.kr/LUMEN_00/) | Seeds become trees and stars in a garden that incorporates the colors of time and previous visits. |
+| [SENTIO](https://creative-lab.moip.ai.kr/SENTIO_00/) | Four rooms featuring time waves, Conway's Game of Life, a moving mandala and altered perception. |
+
+### Memory & Traces
+
+| World | Experience |
+| --- | --- |
+| [AURORAMIND](https://creative-lab.moip.ai.kr/auroramind/) | A personal universe whose stars and constellations preserve traces of movement. |
+| [ENGRAM](https://creative-lab.moip.ai.kr/engram/) | Twenty seconds of movement become a constellation, accompanied by a chosen word. |
+| [BETWEEN — AWAKENING](https://creative-lab.moip.ai.kr/BETWEEN_01/) | Grow fractal trees and leave stars of memory across changing time of day. |
+| [BREATH](https://creative-lab.moip.ai.kr/BREATH_00/) | Stillness grows roots of light, movement sends particles flowing, and stars become a personal poem. |
+| [PHENOMENON — REFLECTION](https://creative-lab.moip.ai.kr/PHENOMENON_Improved_00/) | A reflective journey through breath, estimated time, spiral life and a universe seeded by a name. |
+| [THE OBSERVER — AFTERGLOW](https://creative-lab.moip.ai.kr/The_Observer_Improved/) | Seven acts turn input into light and trajectories, layering present and past constellations. |
+
+### Ideas & Creation
+
+| World | Experience |
+| --- | --- |
+| [BEYOND](https://creative-lab.moip.ai.kr/beyond/) | Explore five creative lenses: reversal, removal, amplification, combination and the future. |
+| [NAMES](https://creative-lab.moip.ai.kr/names/) | A name becomes the seed of a constellation whose time you can control. |
+| [THE THRESHOLD](https://creative-lab.moip.ai.kr/threshold/) | Scroll to crack walls, release light and cross the boundaries of six scenes. |
+| [SAI](https://creative-lab.moip.ai.kr/sai/) | Seven experiments in breath, time, life, perception, connection, emptiness and return. |
+
+### Cosmos & Dimensions
+
+| World | Experience |
+| --- | --- |
+| [ANOMALIA](https://creative-lab.moip.ai.kr/anomalia/) | Cross five unfamiliar worlds to unlock a hidden sixth world beyond familiar directions. |
+| [THE OUTSIDE](https://creative-lab.moip.ai.kr/outside/) | Explore toroidal, folded, memory, fractal and horizon worlds before reaching an observer dimension. |
+| [UNWRITTEN](https://creative-lab.moip.ai.kr/unwritten/) | Journey through event horizons, luminous gardens, oceans of memory, possible cities, fractals and auroras. |
+| [LIMEN — INFINITY GARDEN](https://creative-lab.moip.ai.kr/LIMEN_Garden/) | Six gardens featuring breathing spheres, Möbius surfaces, fractal trees and interactive constellations. |
+| [THE OBSERVATORY](https://creative-lab.moip.ai.kr/The_Observatory_Improved/) | A poetic observatory of six scenes exploring the universe, life, mind and questions. |
+| [THE UNIVERSE CALLED YOU](https://creative-lab.moip.ai.kr/universe/) | Seven chapters of absence, time, repetition, observation, mind, others and silence, including the Ship of Theseus. |
+
+## The NOEMA portal experience
+
+<p align="center">
+  <img src="assets/worlds/anima.webp" width="32%" alt="ANIMA conceptual artwork">
+  <img src="assets/worlds/engram.webp" width="32%" alt="ENGRAM conceptual artwork">
+  <img src="assets/worlds/nocturne.webp" width="32%" alt="NOCTURNE conceptual artwork">
+</p>
+
+- **Living particle universe:** An interactive orbital navigator presents all 38 worlds. Select a luminous node to preview the corresponding artwork.
+- **Words into particles:** Enter a word to temporarily reshape the particle sphere into text. Trigger a wave or pause and resume the animation.
+- **Choose your own path:** Open the selected world, browse the full atlas, combine category filters with search, or let a random selection take you to another world.
+- **Optional ambient audio:** Sound is synthesized in the browser and starts only after explicit user interaction.
+- **Accessible navigation:** Static artwork links remain available without JavaScript or Canvas. The portal includes a skip link, keyboard controls, responsive layouts and reduced-motion handling.
+
+### Portal controls
+
+| Control | Action |
+| --- | --- |
+| Luminous orbit node | Select a world and view its description |
+| Left / right arrow in the artwork navigation area | Previous / next world |
+| B | Trigger a particle wave |
+| / | Focus the search field |
+| Word form | Transform particles into entered text |
+| Pause / resume | Control animation |
+| Sound toggle | Enable or disable optional ambient sound |
+| Random-world button | Enter a randomly selected world other than the current selection |
+
+The artwork controls vary by world. Individual works may use different gestures, keyboard controls, sound or browser storage. Explore their own instructions.
+
+## Creative technology and privacy
+
+The root NOEMA portal uses HTML, CSS, JavaScript, Canvas-based particle rendering, browser-synthesized audio and WebP artwork. It requires no application build step, remote AI API, account, external JavaScript or CSS library, CDN, external font or analytics service.
+
+The portal adjusts particle density for smaller screens, caps high-DPI rendering cost, pauses animation in hidden tabs and respects the reduced-motion preference. Its orbit navigator expands to accommodate the collection.
+
+Search terms and particle-text inputs are processed locally by the root portal. These statements concern the portal itself, not a comprehensive privacy audit of every independent artwork. Some worlds preserve visit memories or other local state as part of their artistic experience. Review each work's implementation and documentation for its specific behavior.
+
+AI creativity is the project's artistic research theme. The root atlas is not an AI inference service and does not require a live language model. Artificial-life simulations and artwork metaphors are not demonstrations of machine consciousness or psychological assessments.
+
+All 38 atlas WebP images are conceptual illustrations inspired by the artworks, not screenshots of the original interactive experiences.
+
+## Repository structure
+
+```text
+Creative_LAB/
+├── index.html            # NOEMA portal, static cards and embedded world data
+├── favicon.svg           # Portal emblem
+├── assets/
+│   ├── portal.css        # Responsive visual design
+│   ├── portal.js         # Particle engine, navigation, filters and audio
+│   └── worlds/           # 38 conceptual WebP illustrations
+├── PORTAL_WORLDS.json    # Catalog of linked world paths
+├── aether/               # Independent artwork
+├── anima/                # Independent artwork
+├── ...                   # Other artwork directories
+├── README.md             # English project documentation
+├── .nojekyll             # Static GitHub Pages publishing
+└── CNAME                 # creative-lab.moip.ai.kr
 ```
-Creative_LAB/                       ← 기존 저장소 루트
-├─ index.html                       ← 이 포털
-├─ favicon.svg                      ← 이 포털의 파비콘
-├─ assets/
-│  ├─ portal.css                    ← 시각 디자인 / 반응형 레이아웃
-│  ├─ portal.js                     ← 입자 엔진 / 탐색 / 필터 / 오디오
-│  └─ worlds/                       ← 작품별 포털 전용 추상 아트 38장
-│     ├─ aether.webp
-│     └─ ...
-├─ README.md                        ← 이 설명서
-├─ .nojekyll                        ← GitHub Pages에서 정적 파일 직접 제공
-├─ CNAME                            ← 기존 파일 유지 (ZIP에서 제공하지 않음)
-├─ aether/                          ← 기존 작품 폴더 유지
-├─ anima/
-└─ ... (38개 작품 폴더)
+
+The catalog grew from 16 worlds to 38 on November 14, 2026. Existing worlds retain their separate directories and entry points. The full repository contains the portal and all linked artwork directories; the historical portal-only ZIP was not a complete standalone copy of the collection.
+
+### Run locally
+
+With Git and Python 3 installed:
+
+```sh
+git clone https://github.com/teamprotofelix/Creative_LAB.git
+cd Creative_LAB
+python -m http.server 8000
 ```
 
-## 개발자가 알아둘 점
+Open [http://localhost:8000/](http://localhost:8000/). The root HTML can also be opened directly for basic portal checks, but a local server is preferable for testing navigation and browser behavior across the collection.
 
-- 포털의 작품 데이터는 `index.html` 하단 `script#worldData`에 있습니다. 각 작품 카드는 HTML로 미리 기록되어 있으므로 **자바스크립트가 실행되지 않아도 카드 링크는 작동**합니다. 작품을 추가·제거하려면 데이터와 해당 카드를 모두 수정해야 합니다.
-- 모든 링크는 `./폴더명/index.html`의 상대 경로입니다. GitHub Pages 사용자 지정 도메인뿐 아니라 프로젝트 하위 경로에서도 작동합니다.
-- `.webp` 38장은 각 작품의 실제 캡처가 아니라 **포털 전용으로 생성한 추상 시각화**입니다. 사진·스크린샷으로 오해하지 않도록 제작했습니다.
-- 루트에서 새로 만드는 파일만 포함합니다. 이미 존재하는 사이트의 HTML/CSS/JS는 번들에 넣지 않습니다.
-- 외부 JS/CSS/CDN, 원격 API, 외부 글꼴, 쿠키, 추적기, 비밀키, 계정 정보, 빌드 단계가 없습니다. 외부 사이트로 이동하는 링크는 GitHub 저장소 링크뿐입니다.
-- 로컬 사용자 입력(검색어·형상화 단어)은 사이트 내에서만 쓰이며 서버로 전송하지 않습니다. 오디오 재생은 명시적으로 선택해야 시작합니다.
+### GitHub Pages deployment
 
-## 검증
+The repository contains `.nojekyll` and the existing CNAME for `creative-lab.moip.ai.kr`. Use **Settings → Pages → Deploy from a branch → main → /(root)** for branch-based publishing. Preserve the custom domain, original artwork folders and case-sensitive relative paths. Do not introduce an unnecessary parent directory when uploading a portal update.
 
-- GitHub 연결을 통해 저장소 내 38개 폴더에 각각 `index.html`이 있는지 확인했습니다.
-- Chromium(HTML/CSS/JS 인라인 주입 시험)에서 데스크톱(1440×900), 모바일 세로(390×844), 모바일 가로(844×390)의 기본 기능과 주요 조작을 점검했습니다.
-- 점검 항목: JS 예외 0개, 38개 카드, 이전/다음 선택, 입자 단어 형상화, 검색, 분야 필터 및 가로 화면의 넘침 여부. 실제 작품 진입은 배포 후 최종 확인이 필요합니다.
-- 시험 환경의 브라우저는 로컬 HTTP 접속이 정책상 차단되어 있었으므로 **실제 GitHub Pages 게시 후의 CDN/DNS/정적 파일 서빙은 아직 검증하지 않았습니다.** 실제 배포에서 링크를 한 번씩 확인하세요.
+### Adding a new world
 
-© Creative LAB. 포털 구현 및 자체 생성 아트만 이 아카이브에 추가합니다. 개별 작품의 기존 라이선스는 각 폴더의 원문을 따릅니다.
+1. Keep the artwork in its own directory with an `index.html` entry point.
+2. Add an appropriately sized conceptual WebP cover in `assets/worlds/`.
+3. Update the embedded `script#worldData` JSON and the corresponding static HTML card in `index.html`.
+4. Synchronize `PORTAL_WORLDS.json`, visible counts and descriptions.
+5. Check links, keyboard navigation, responsive layout, search, filters, animation controls and fallback behavior.
 
+Preserve static cards so the collection remains navigable when JavaScript is unavailable. Avoid breaking historical artwork URLs.
 
-## 2026-11-14 — 신규 연결 작품 22개
+## Validation and limitations
 
-기존 16개 작품은 그대로 유지하고, 현재 `main` 저장소에서 하위 폴더의 `index.html` 존재를 확인한 아래 22개 작품을 추가했습니다. 설명은 각 폴더의 README.md를 검토하여 작성했습니다.
+The previous portal documentation records isolated Chromium checks at desktop (1440 × 900), mobile portrait (390 × 844) and mobile landscape (844 × 390) viewport sizes. Reported checks covered 38 cards, previous/next navigation, particle-word transformation, search, category filtering, layout overflow and JavaScript errors.
 
-| 폴더 | 화면에서 보이는 이름 | 특징 |
-|---|---|---|
-| `AION_THE_BETWEEN` | AION — THE BETWEEN · 사이의 우주 | 관측·시간·생명·마음·인지·관계·무한의 일곱 방을 지나며 숨은 관찰자의 방을 발견합니다. |
-| `BB_mirror` | MIRROR OF COGNITION · 인지의 거울 | 움직임·흔적·호흡·시간·질문·기억·소멸·귀환을 여덟 장면으로 체험합니다. |
-| `BC_THE_SPACE_BETWEEN` | THE SPACE BETWEEN · 여백의 우주 | 숨, 시간, 생명, 인식, 관계와 여운을 통과하며 조용한 편지를 만드는 일곱 공간입니다. |
-| `BETWEEN_00` | BETWEEN — THE GARDEN · 시간이 머무는 정원 | 빛의 씨앗을 심으면 브라우저를 닫아 둔 동안의 시간까지 계산해 다시 자란 모습으로 만납니다. |
-| `BETWEEN_01` | BETWEEN — AWAKENING · 당신이 보는 순간 | 손끝에서 프랙털 나무가 자라고, 새벽부터 심야까지 움직이는 시간 위에 기억의 별이 남습니다. |
-| `BREATH_00` | BREATH · 관찰될 때 피어나는 세계 | 머무름에는 빛의 뿌리가 자라고 움직임에는 입자가 흐릅니다. 별을 남기고 나만의 시를 만듭니다. |
-| `LIMEN` | LIMEN — THE EDGE · 존재의 가장자리 | 숨·시간·마음·생명·인식·관계의 정원을 지나 마지막에 나만의 문장을 만납니다. |
-| `LIMEN_Garden` | LIMEN — INFINITY GARDEN · 경계가 사라지는 정원 | 호흡하는 구체부터 뫼비우스 곡면, 프랙털 나무, 직접 잇는 별자리까지 여섯 정원을 탐험합니다. |
-| `LUMEN_00` | LUMEN · 빛의 기억 | 빛의 씨앗이 나무로 피어났다가 별이 되는 정원. 시간대의 색과 지난 방문의 기억을 간직합니다. |
-| `Mirror_BC` | MIRROR — REACTION · 당신이 만드는 거울 | 손끝을 따라 Gray–Scott 반응·확산 무늬가 생겨나고, 일곱 장면에서 기억과 고요를 경험합니다. |
-| `OBSERVER` | OBSERVER · 관찰자 | 화면에 별을 심으며 하나의 우주를 만들고, 이번 방문만의 서명과 마지막 장면을 만나봅니다. |
-| `PHENOMENON_00` | PHENOMENON — SIX · 당신이라는 현상 · 여섯 장 | 호흡·시간·생명·문자 별빛을 차례로 지나며 지금 여기에 있는 자신의 순간을 바라봅니다. |
-| `PHENOMENON_8CH` | PHENOMENON — EIGHT · 당신이라는 현상 · 여덟 장 | 어둠·첫 빛·시간·기억·호흡·관찰자·하나·끝, 여덟 장에서 보는 자와 보이는 자를 탐색합니다. |
-| `PHENOMENON_Improved_00` | PHENOMENON — REFLECTION · 당신이라는 현상 · 성찰 | 느린 호흡과 추정 시간, 나선형 생명, 이름으로 그려지는 우주를 거쳐 하나의 장면을 남깁니다. |
-| `SAI_The_Interval_00` | SAI — THE INTERVAL · 숨과 숨 사이 | 호흡·생각·시간·타인·자아의 간격을 통과하며 방문 기록으로 짧은 시와 별자리를 완성합니다. |
-| `SENTIO_00` | SENTIO · 당신을 기억하는 풍경 | 시간 물결, 콘웨이 생명게임, 움직이는 만다라, 지연·반전된 인식점을 네 개의 방에서 탐험합니다. |
-| `The_Observatory_Improved` | THE OBSERVATORY · 관측소 | 우주와 생명, 마음과 질문을 여섯 장면으로 내려가며 살펴보는 시적 관측소입니다. |
-| `The_Observer_Improved` | THE OBSERVER — AFTERGLOW · 관찰자 · 일곱 막 | 입력이 빛과 궤적이 되는 일곱 막. 현재의 별자리와 지난 방문의 흔적이 겹쳐집니다. |
-| `mirror` | MIRROR — SEVEN QUESTIONS · 거울 · 읽는 동안 읽히는 경험 | 단어를 지우고, 시간·주의·자아·침묵을 거쳐 움직임으로 생성된 세션 초상화를 만납니다. |
-| `mirror_room` | MIRROR ROOM · 거울 · 고요의 흔적 | 손끝에 반응하는 확산 무늬를 남기고 9초의 고요함 뒤에 움직임의 거울을 확인합니다. |
-| `sai` | SAI · 보이지 않는 것들의 정원 | 숨·시간·생명·인식·연결·비움·귀환의 일곱 실험에서 새로운 관계와 시선을 발견합니다. |
-| `universe` | THE UNIVERSE CALLED YOU · 당신이라는 우주 · 일곱 장 | 부재·시간·반복·관찰·마음·타인·침묵을 따라 테세우스의 배와 존재의 질문을 탐험합니다. |
+The original test environment blocked local HTTP access, so those historical checks used inline HTML/CSS/JS and did not establish actual GitHub Pages serving, DNS behavior or successful entry into every independent world. Browser emulation is not a substitute for physical-device or assistive-technology testing.
 
-**포털만 배포**: 이 ZIP 파일에는 기존 38개 작품 폴더 자체가 없습니다. 저장소에 이미 있는 하위 폴더를 삭제하거나 이동하지 마세요. `CNAME`은 ZIP에 포함하지 않았으며, 기존 `creative-lab.moip.ai.kr` 설정을 유지하면 됩니다.
+The current main-branch catalog contains 38 matching artwork entry files and 38 WebP covers. This is a repository-level inventory check, not a new end-to-end browser or hosting test.
 
-**탐색 로직**: `assets/portal.js`의 궤도 노드를 고정 16개 구성에서 작품 수에 따라 확장되는 1~3개 궤도로 변경했습니다. 모바일에서는 노드 번호를 선택·호버한 경우에만 표시해 복잡도를 낮춥니다. 모든 38개 작품은 아틀라스 검색/분야별 필터 및 하단 카드에서도 접근할 수 있습니다.
+## Join the experiment
 
-**작품 이미지**: 신규 22개 WebP는 해당 작품 README에 나온 개념을 표현한 포털용 창작 추상 아트입니다. 실제 원본 작품 화면 캡처가 아닙니다. 기존 16개 WebP는 원본 그대로 유지합니다.
+Creative LAB welcomes digital artists, creative coders, AI researchers, designers, philosophers and curious visitors from around the world.
+
+Explore a world. Notice how it responds. Consider what changes when a gesture, a word, a memory or a mathematical rule becomes an artistic medium.
+
+Contributions can explore new interaction patterns, experimental generative techniques, artificial life, accessibility, performance, translations or thoughtful questions about the relationship between computation and human experience. Open a [GitHub issue](https://github.com/teamprotofelix/Creative_LAB/issues) or propose a pull request. Respect the individuality and existing behavior of each artwork.
+
+## Credits and usage
+
+**Creative LAB · NOEMA — THE UNBOUND ATLAS · TeamProtoFelix**
+
+The portal implementation and its conceptual cover artwork are part of this collection. Individual works may have their own credits and usage conditions. Respect those original notices and any third-party licenses. No repository-wide license file was identified at the root; public repository availability does not itself grant blanket permission to redistribute all artwork and code.
+
+---
+
+<p align="center"><strong>Thirty-eight worlds. One sense of wonder. No final boundary.</strong></p>
+<p align="center">Beyond the visible, the experiment begins with you.</p>
+<p align="center"><a href="https://creative-lab.moip.ai.kr/">Enter NOEMA</a> · <a href="https://github.com/teamprotofelix">TeamProtoFelix</a></p>
